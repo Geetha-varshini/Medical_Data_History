@@ -1,4 +1,4 @@
-# 🏥 PRSQ-01 – Medical Data History (SQL Project)
+# 🏥  Medical Data History (SQL Project)
 
 ## 📌 Project Overview
 The Medical Data History project is a SQL-based data analysis project using MySQL. It focuses on analyzing patient information, hospital admissions, doctors, diagnoses, and medical records.
@@ -56,7 +56,7 @@ This project includes 34 SQL queries covering data retrieval, filtering, sorting
 ## 📂 Project Structure
 
 ```text
-PRSQ-01-Medical-Data-History/
+Medical-Data-History/
 │
 ├── README.md
 ├── DATASET.csv
