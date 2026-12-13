@@ -59,7 +59,7 @@ This project includes 34 SQL queries covering data retrieval, filtering, sorting
 PRSQ-01-Medical-Data-History/
 │
 ├── README.md
-├── DATASET
+├── DATASET.csv
 └── project_medical_history.sql
 
 ```
