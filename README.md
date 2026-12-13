@@ -59,7 +59,6 @@ This project includes 34 SQL queries covering data retrieval, filtering, sorting
 Medical-Data-History/
 │
 ├── README.md
-├── DATASET.csv
 └── project_medical_history.sql
 
 ```
